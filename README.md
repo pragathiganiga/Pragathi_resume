@@ -1,5 +1,3 @@
-# Pragathi_resume
-
 # Pragathi Ganiga  
 
 📍 Mangalore, Karnataka, India  
